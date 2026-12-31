@@ -1,0 +1,24 @@
+{
+  "name": "字卡传讯",
+  "short_name": "字卡传讯",
+  "description": "字卡传讯 · 站外消息通知",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17171f",
+  "theme_color": "#17171f",
+  "icons": [
+    {
+      "src": "notify-icon.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "notify-badge.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "monochrome"
+    }
+  ]
+}
